@@ -4,19 +4,21 @@ PRODID:-//UK Bin Collection Data//bin_to_ics.py//EN
 NAME:Buckinghamshire Bins
 X-WR-CALNAME:Buckinghamshire Bins
 BEGIN:VEVENT
-SUMMARY:Bin Collection: Food waste\, General waste
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-UID:bin-collection-2026-11-26-1157@ukbincollection
-DESCRIPTION:Collection for: Food waste\, General waste
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bin Collection: Mixed recycling\, Paper and cardboard recycling\, 
- Small household electricals\, batteries and textiles\, Garden waste
+SUMMARY:Bin Collection: Food waste\, Mixed recycling\, Paper and cardboard
+  recycling\, Small household electricals\, batteries and textiles\, Garden
+  waste
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-UID:bin-collection-2026-12-03-9738@ukbincollection
-DESCRIPTION:Collection for: Mixed recycling\, Paper and cardboard recyclin
- g\, Small household electricals\, batteries and textiles\, Garden waste
+UID:bin-collection-2026-12-03-9277@ukbincollection
+DESCRIPTION:Collection for: Food waste\, Mixed recycling\, Paper and cardb
+ oard recycling\, Small household electricals\, batteries and textiles\, Ga
+ rden waste
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bin Collection: General waste
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+UID:bin-collection-2026-12-10-2643@ukbincollection
+DESCRIPTION:Collection for: General waste
 END:VEVENT
 END:VCALENDAR
